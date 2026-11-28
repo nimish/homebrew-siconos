@@ -1,8 +1,9 @@
 class Siconos < Formula
   desc "Model and simulate nonsmooth dynamical systems"
   homepage "https://nonsmooth.gricad-pages.univ-grenoble-alpes.fr/siconos/"
-  url "https://github.com/siconos/siconos/archive/refs/tags/4.5.0.tar.gz"
-  sha256 "9519d5a73511c557e9e955f0b50b21ba9649d559c5219bf767ee55c3083258bc"
+  url "https://github.com/siconos/siconos/archive/refs/tags/2026-11.tar.gz"
+  version "2026-11"
+  sha256 "669a88db1335399ac4af971ff521e36c2abe2eaf85e295fb8f168379cbdf6b23"
   license "Apache-2.0"
 
   depends_on "cmake" => :build
